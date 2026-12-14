@@ -8,3 +8,4 @@ const message: string =
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(`${outputDir}/entry.txt`, message + "\n", "utf8");
 console.log(message);
+console.log("Sunset Tackle entry ready.");
